@@ -73,7 +73,7 @@ The tool will:
 
 ## Project Status
 
-This project is actively under development. The current version fetches and displays AQI, humidity, and altitude data. The scoring system that combines these into a unified quality estimate is still being designed — contributions and domain expertise (especially from environmental scientists or statisticians) are very welcome.
+This project is no longer under development— contributions and domain expertise are still very welcome and eventually be implemented.
 
 **Planned features:**
 - Weighted scoring system combining all factors (Partially done)
